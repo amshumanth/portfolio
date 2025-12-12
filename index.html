@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>amshumanth — Portfolio</title>
+	<link rel="stylesheet" href="styles.css" />
+	<meta name="description" content="Portfolio of amshumanth — projects, about and contact." />
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="#">amshumanth</a>
+			<button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+				<span class="hamburger"></span>
+			</button>
+			<nav id="site-nav" class="site-nav">
+				<a href="#about">About</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container">
+				<h1>Hi, I'm <span class="name-highlight">amshumanth</span></h1>
+				<p class="lead">I build elegant, accessible web experiences.</p>
+				<p>
+					<a href="#projects" class="btn">See my work</a>
+					<a href="#contact" class="btn btn-outline">Get in touch</a>
+				</p>
+			</div>
+		</section>
+
+		<section id="about" class="about container">
+			<h2>About</h2>
+			<p>
+				I'm a web developer who focuses on clean interfaces, performance, and accessibility. This
+				portfolio is a starting point — replace the sample projects and bio with your own content.
+			</p>
+		</section>
+
+		<section id="projects" class="projects container">
+			<h2>Projects</h2>
+			<div class="grid">
+				<article class="card">
+					<h3>Project One</h3>
+					<p>Short summary of a project. Add links, screenshots, and tech used.</p>
+					<p><a class="link" href="#">View project</a></p>
+				</article>
+
+				<article class="card">
+					<h3>Project Two</h3>
+					<p>Short summary of a project. Replace with your project details.</p>
+					<p><a class="link" href="#">View project</a></p>
+				</article>
+
+				<article class="card">
+					<h3>Project Three</h3>
+					<p>Short summary of a project. Add repository or live demo link here.</p>
+					<p><a class="link" href="#">View project</a></p>
+				</article>
+			</div>
+		</section>
+
+		<section id="contact" class="contact container">
+			<h2>Contact</h2>
+			<p>If you'd like to work together, send a message below or connect on social media.</p>
+			<form id="contact-form" class="contact-form">
+				<label>
+					<span>Name</span>
+					<input type="text" name="name" required />
+				</label>
+				<label>
+					<span>Email</span>
+					<input type="email" name="email" required />
+				</label>
+				<label>
+					<span>Message</span>
+					<textarea name="message" rows="5" required></textarea>
+				</label>
+				<button type="submit" class="btn">Send</button>
+				<p id="form-msg" class="form-msg" aria-live="polite"></p>
+			</form>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<small>&copy; <span id="year"></span> amshumanth — Built with care.</small>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
